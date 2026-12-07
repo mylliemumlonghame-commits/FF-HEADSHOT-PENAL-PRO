@@ -1,0 +1,204 @@
+```
+<!DOCTYPE html>
+
+```
+  
+```
+<html>
+
+```
+  
+```
+<head>
+
+```
+  
+```
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+```
+  
+```
+<title>FF HEADSHOT PANEL PRO</title>
+
+```
+  
+```
+<style>
+
+```
+  
+```
+body {
+
+```
+  
+```
+ background:#10131d;
+
+```
+  
+```
+ color:white;
+
+```
+  
+```
+ font-family:Arial;
+
+```
+  
+```
+ text-align:center;
+
+```
+  
+```
+ padding:20px;
+
+```
+  
+```
+}
+
+```
+  
+```
+h1 {color:orange;}
+
+```
+  
+```
+.card {
+
+```
+  
+```
+ background:#202638;
+
+```
+  
+```
+ padding:20px;
+
+```
+  
+```
+ border-radius:15px;
+
+```
+  
+```
+ margin:15px 0;
+
+```
+  
+```
+}
+
+```
+  
+```
+button {
+
+```
+  
+```
+ background:orange;
+
+```
+  
+```
+ padding:12px 25px;
+
+```
+  
+```
+ border:0;
+
+```
+  
+```
+ border-radius:8px;
+
+```
+  
+```
+}
+
+```
+  
+```
+</style>
+
+```
+  
+```
+</head>
+
+```
+  
+```
+<body>
+
+```
+  
+```
+<h1>FF HEADSHOT PANEL PRO</h1>
+
+```
+  
+```
+<p>My Sensitivity Companion</p>
+
+```
+  
+```
+<div class="card">
+
+```
+  
+```
+<h3>One Tap Headshot</h3>
+
+```
+  
+```
+<button onclick="alert('One Tap Mode Selected')">SELECT</button>
+
+```
+  
+```
+</div>
+
+```
+  
+```
+<div class="card">
+
+```
+  
+```
+<h3>Drag Headshot</h3>
+
+```
+  
+```
+<button onclick="alert('Drag Mode Selected')">SELECT</button>
+
+```
+  
+```
+</div>
+
+```
+  
+```
+</body>
+
+```
+  
+```
+</html>
+
+```
